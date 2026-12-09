@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "spec": {
+      "source": "klerith/fernando-skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/spec/SKILL.md",
+      "computedHash": "7cfb0e0aeb6b47dfdbaabef5fa0f6dfaba1c50c8cd9dd0ea0c8a94ac71e08e05"
+    }
+  }
+}
