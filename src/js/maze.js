@@ -51,9 +51,13 @@ const MAZE = MAZE_STR.map( ( row ) => row.split( '' ).map( parseTile ) );
 
 const TUNNEL_ROW = 14;
 const PACMAN_START = { x: 13, y: 23 };
+// Orden = color en render.js: rojo, rosa, cian, naranja.
+// delay: frames quieto en la pen antes de salir (a ~60 fps, 120 frames ≈ 2 s).
 const GHOST_STARTS = [
-  { x: 13, y: 14, kind: 'hunter' }, // dentro de la pen
-  { x: 14, y: 14, kind: 'random' }, // dentro de la pen
+  { x: 12, y: 14, kind: 'chaser', delay: 0 },     // rojo, persigue por la ruta mas corta
+  { x: 13, y: 14, kind: 'ambusher', delay: 120 }, // rosa, embosca 4 celdas por delante
+  { x: 14, y: 14, kind: 'wanderer', delay: 240 }, // cian, erratico
+  { x: 15, y: 14, kind: 'shy', delay: 360 },      // naranja, huye cuando esta cerca
 ];
 
 window.MAZE = MAZE;
