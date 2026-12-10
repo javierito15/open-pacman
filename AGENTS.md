@@ -25,7 +25,7 @@ Pac-Man clone in vanilla JS/HTML/CSS. No package manager, bundler, tests, linter
 - Tunnel row is `TUNNEL_ROW = 14`; horizontal wrap happens there.
 - Tile legend and coordinates are documented at the top of `src/js/maze.js` and `src/js/game.js`.
 
-## Conventions!!
+## Conventions!!!
 
 - Comments, UI text, README, and specs are in **Spanish**. Keep new text consistent (the `/spec` flow also mirrors the prompt language).
 - Style uses `function` declarations, `const`/`let`, and spaced parens/arrays (e.g. `grid[ y ][ x ]`, `( 'game' )`). Match surrounding code.
